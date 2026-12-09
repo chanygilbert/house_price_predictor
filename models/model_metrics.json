@@ -1,0 +1,16 @@
+{
+    "best_model": "Hist Gradient Boosting",
+    "test_r2": 0.844990389163397,
+    "test_mae": 0.2984325227181325,
+    "test_rmse": 0.45069500302744925,
+    "tuning_best_params": {
+        "model__n_estimators": 200,
+        "model__min_samples_split": 5,
+        "model__min_samples_leaf": 1,
+        "model__max_features": 0.6,
+        "model__max_depth": 30
+    },
+    "cv_best_r2": 0.8188434100634797,
+    "random_state": 42,
+    "test_size": 0.2
+}
